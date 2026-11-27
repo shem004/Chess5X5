@@ -1,7 +1,9 @@
 .vscode/
 build/
+unittest/build/
 gamelog.txt
 action
 state
 !state/
 ~$*
+.DS_Store
